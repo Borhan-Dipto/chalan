@@ -13,7 +13,7 @@ Rules for every step:
 ## Phase 1 — Challan engine
 - [x] Core types: shop/branding info, a challan line item, a full `Challan`
 - [x] Sequential per-shop challan numbering scheme (e.g. `CH-0001`)
-- [ ] Bilingual (Bangla/English) field-label dictionary for challan text
+- [x] Bilingual (Bangla/English) field-label dictionary for challan text
 - [ ] Amount-in-words helper — **placeholder only**, to be replaced once the sibling
       [taka](https://github.com/Borhan-Dipto/taka) library is published and can be imported for
       real; keep this one deliberately minimal rather than building a second, competing
