@@ -14,3 +14,9 @@
   the COD-amount label — with a typed `Record<Locale, ChallanLabels>` so the compiler refuses a
   locale missing a key, and `getChallanLabels()` falling back to English for an unrecognised
   locale value. 4 new unit tests.
+- Amount-in-words placeholder (`src/lib/challan/amount-in-words-placeholder.ts`): a minimal
+  English, international-grouping ("thousand"/"million") number-to-words converter so a challan
+  can print a "Taka ... Only" line today. Explicitly flagged in the file itself as a stand-in —
+  the sibling `taka` library is the real source of truth for BD-convention (lakh/crore) amounts
+  in words, in Bangla, once it's published; this file should be deleted and replaced with a real
+  import at that point. 12 new unit tests. Phase 1 (the challan engine) is now complete.
